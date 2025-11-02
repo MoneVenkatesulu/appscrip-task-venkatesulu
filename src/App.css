@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  color: #222;
+  background-color: #f0f8ff;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 1rem;
+
+  @media (min-width: 576px) {
+    font-size: 1.4rem;
+  }
+  @media (min-width: 992px) {
+    font-size: 1.7rem;
+  }
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  @media (max-width: 576px) {
+    font-size: 0.7rem;
+  }
+}
+
+input {
+  padding: 0.2rem;
+  outline: none;
+  border: 1px solid #6b6b6b;
+  border-radius: 2px;
+}
+
+.responsive-padding {
+  padding: 0.5rem 1rem;
+}
+
+@media (min-width: 576px) {
+  .responsive-padding {
+    padding: 1rem 2rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .responsive-padding {
+    padding: 1rem 3rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .responsive-padding {
+    padding: 1rem 6rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .responsive-padding {
+    padding: 1rem 9rem;
+  }
+}
+
+.page-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-content {
+  flex: 1;
+  overflow: auto;
+}
+
+.no-data-container {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-data-img {
+  width: 200px;
+  border-radius: 10px;
+
+  @media (min-width: 768px) {
+    width: 300px;
+  }
+}

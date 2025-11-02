@@ -1,0 +1,44 @@
+.product-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+
+  @media (max-width: 575px) {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  @media (min-width: 576px) {
+    margin-top: 4rem;
+  }
+  @media (min-width: 768px) {
+    gap: 2rem;
+  }
+}
+
+.product-details-img {
+  width: 40%;
+  height: 60%;
+  max-width: 300px;
+  max-height: 500px;
+  min-width: 150px;
+
+  @media (max-width: 575px) {
+    align-self: center;
+    max-height: 250px;
+  }
+}
+
+.product-details-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-details-description {
+  text-align: justify;
+
+  @media (max-width: 575px) {
+    font-size: 0.9rem;
+  }
+}

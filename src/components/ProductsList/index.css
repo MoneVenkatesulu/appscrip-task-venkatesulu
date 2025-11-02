@@ -1,0 +1,40 @@
+.filters-products-container {
+  display: flex;
+  gap: 0.5rem;
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+  }
+}
+
+.filter-container {
+  width: 130px;
+  flex-shrink: 0;
+}
+
+.products-list-heading-filters-btn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+}
+
+.products-list-filters-btn {
+  padding: 0.2rem 0.8rem;
+  background: transparent;
+  border: 1px solid;
+  border-radius: 2px;
+  cursor: pointer;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.products-list {
+  list-style-type: none;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

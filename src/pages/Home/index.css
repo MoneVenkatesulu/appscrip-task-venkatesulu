@@ -1,0 +1,33 @@
+.home-content {
+  height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-description {
+  text-align: center;
+
+  @media (min-width: 576px) {
+    width: 80%;
+  }
+  @media (min-width: 992px) {
+    width: 60%;
+  }
+}
+
+.home-navigate-link {
+  text-decoration: none;
+  padding: 0.2rem;
+  cursor: pointer;
+  border: 1px solid #222;
+  border-radius: 2px;
+  background: transparent;
+  color: #222;
+  margin-top: 1rem;
+
+  @media (max-width: 575px) {
+    font-size: 0.8rem;
+  }
+}

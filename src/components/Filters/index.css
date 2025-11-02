@@ -1,0 +1,23 @@
+.filter-heading {
+  margin-top: 0.8rem;
+}
+
+.filter-category-list {
+  list-style-type: none;
+}
+
+.filter-item {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.clear-filters-btn {
+  padding: 0.2rem 0.8rem;
+  margin-top: 1rem;
+  background: transparent;
+  border: 1px solid;
+  border-radius: 2px;
+  cursor: pointer;
+}
